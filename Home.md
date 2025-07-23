@@ -12,8 +12,15 @@
 | Task | Use it to provide instructional information, answering the question "How to do this?" |
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
-! [An image of a peony] (https://github.com/elapsheva/tech_writing/blob/main/23f544155724a41ddd100250392ce05c.jpg)
+![An image of a peony.](https://github.com/elapsheva/tech_writing/blob/main/23f544155724a41ddd100250392ce05c.jpg)
+
+[e.lapsheva@gmail.com](mailto:e.lapsheva@gmail.com)
 
 ## Heading 2
-here is my text
+
+# Table of Contents
+1. [My Topic Title](#My-Topic-Title)
+2. [My topic subtitle](#My-topic-subtitle)
+
+
 ### Heading 3

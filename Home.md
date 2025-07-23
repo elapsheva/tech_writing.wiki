@@ -12,6 +12,8 @@
 | Task | Use it to provide instructional information, answering the question "How to do this?" |
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
+! [An image of a peony] (https://github.com/elapsheva/tech_writing/blob/main/23f544155724a41ddd100250392ce05c.jpg)
+
 ## Heading 2
 here is my text
 ### Heading 3

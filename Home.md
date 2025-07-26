@@ -27,7 +27,7 @@
 
 
 <div align="left">
-    <a href="https://www.youtube.com/watch?v=Z-vZuBXoCmk" target="_blank">
-        <img src="https://img.youtube.com/vi/Z-vZuBXoCmk/0.jpg" alt="YouTube Video" style="width:100%;">
+    <a href="https://www.youtube.com/watch?v=YUPROPuS66I&list=RDYUPROPuS66I&start_radio=1&ab_channel=AsakiTakaya" target="_blank">
+        <img src="https://img.youtube.com/vi/v=YUPROPuS66I&list=RDYUPROPuS66I&start_radio=1&ab_channel=AsakiTakaya/0.jpg" alt="YouTube Video" style="width:100%;">
     </a>
 </div>

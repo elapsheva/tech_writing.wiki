@@ -26,9 +26,8 @@
 ### Heading 3
 
 
-<div align='left>
-              <a href="https://www.youtube.com/watch?=Z-vZuBXoCmk">
-                     <img srsc="https://img.youtube.com/vi/Z-vZuBXoCmk/o.jpg"style="width:100%;">
-              </a>
-
+<div align="left">
+    <a href="https://www.youtube.com/watch?v=Z-vZuBXoCmk" target="_blank">
+        <img src="https://img.youtube.com/vi/Z-vZuBXoCmk/0.jpg" alt="YouTube Video" style="width:100%;">
+    </a>
 </div>

@@ -26,8 +26,14 @@
 ### Heading 3
 
 
+
+
+
 <div align="left">
-    <a href="https://www.youtube.com/watch?v=YUPROPuS66I&list=RDYUPROPuS66I&start_radio=1&ab_channel=AsakiTakaya" target="_blank">
-        <img src="https://img.youtube.com/vi/v=YUPROPuS66I&list=RDYUPROPuS66I&start_radio=1&ab_channel=AsakiTakaya/0.jpg" alt="Wicked Always Wins" style="width:50%;">
+    <a href="https://www.youtube.com/watch?v=YUPROPuS66I" target="_blank">
+        <img src="https://img.youtube.com/vi/YUPROPuS66I/0.jpg" alt="Wicked Always Wins" style="width:50%;">
     </a>
 </div>
+
+
+[![Wicked Always Wins](https://img.youtube.com/vi/YUPROPuS66I/0.jpg)](https://www.youtube.com/watch?v=YUPROPuS66I)

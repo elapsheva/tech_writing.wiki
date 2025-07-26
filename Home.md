@@ -28,6 +28,6 @@
 
 <div align="left">
     <a href="https://www.youtube.com/watch?v=YUPROPuS66I&list=RDYUPROPuS66I&start_radio=1&ab_channel=AsakiTakaya" target="_blank">
-        <img src="https://img.youtube.com/vi/v=YUPROPuS66I&list=RDYUPROPuS66I&start_radio=1&ab_channel=AsakiTakaya/0.jpg" alt="Wicked Always Wins" style="width:100%;">
+        <img src="https://img.youtube.com/vi/v=YUPROPuS66I&list=RDYUPROPuS66I&start_radio=1&ab_channel=AsakiTakaya/0.jpg" alt="Wicked Always Wins" style="width:50%;">
     </a>
 </div>

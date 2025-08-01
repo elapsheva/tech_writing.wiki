@@ -33,8 +33,8 @@ A full-length chemistry research paper may contain over a hundred plotted NMR sp
 
 ### Table of Contents
 
-1. [Baseline Correction]()
-2. [Phase Correction]()
+1. [Phase Correction]()
+2. [Baseline Correction]()
 3. [Manual Peak Picking]()
 
 ### Baseline Correction

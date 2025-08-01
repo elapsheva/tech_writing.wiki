@@ -19,7 +19,14 @@ Proper baseline and phase correction greatly improves accuracy for peak picking 
 
 ### Detailed Overview
 
+Collecting and analyzing NMR data is a standard means of characterization of novel and known compounds, as well as crude reaction mixtures.
+NMR spectroscopy is an irreplaceable tool in organic and organometallic chemistry.
+Phase correction and baseline correction improves integration efficiency and coupling constant determination. Peak picking allows for detection of functional groups in a molecule, providing a direct view of the structure. 
+A full-length chemistry research paper may contain over a hundred plotted NMR spectra.  
 
+
+
+### Example
 
 
 ## How to Use MestreNova for Routine NMR Analysis

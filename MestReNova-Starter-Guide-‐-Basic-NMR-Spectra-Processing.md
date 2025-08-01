@@ -1,0 +1,35 @@
+## What is MestreNova?
+
+MestReNova, also abbreviated as MNova, is a comprehensive NMR spectra processing tool. 
+It allows its users to view, process, analyze, and compare NMR spectroscopy data, including 2D NMR spectra.
+In this guide, you will information on performing preliminary steps of NMR spectra processing, such as:
+
+- Phase correction;
+- Baseline correction;
+- Manual peak picking.
+
+
+## Why visualize, "clean up" and plot NMR spectral data? 
+
+### Summary
+
+Presenting NMR data in the graphical format allows for more hands-on, intuitive understanding of the contents of the analyte.
+Assigning NMR peak shifts helps determine chemical structure(s) and composition of the analyzed mixture. Furthermore, presenting NMR spectra in the graphical format is a common practice in modern scientific publications.
+Proper baseline and phase correction greatly improves accuracy for peak picking and further 
+
+### Detailed Overview
+
+
+
+
+## How to Use MestreNova for Routine NMR Analysis
+
+### Table of Contents
+
+1. [Baseline Correction]()
+2. [Phase Correction]()
+3. [Manual Peak Picking]()
+
+### Baseline Correction
+
+## Reference: NMR Shifts of Commonly Used Solvents

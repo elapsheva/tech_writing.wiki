@@ -2,7 +2,7 @@
 
 MestReNova, also abbreviated as MNova, is a comprehensive NMR spectra processing tool. 
 It allows its users to view, process, analyze, and compare NMR spectroscopy data, including 2D NMR spectra.
-In this guide, you will information on performing preliminary steps of NMR spectra processing, such as:
+In this guide, you will information on performing preliminary steps of 1D NMR spectra processing, such as:
 
 - Phase correction;
 - Baseline correction;

@@ -33,14 +33,38 @@ An NMR spectrum pre-processed in MestReNova after performing phase correction, b
 ![Illustration1.](https://github.com/elapsheva/tech_writing/blob/main/Illustration1.jpg)
 
 
-## How to Use MestreNova for Routine NMR Analysis
+## How to Use MestReNova for Routine NMR Analysis
 
 ### Table of Contents
 
-1. [Phase Correction]()
-2. [Baseline Correction]()
-3. [Manual Peak Picking]()
+1. [Phase Correction](#phase-correction)
+2. [Baseline Correction](#baseline-correction)
+3. [Manual Peak Picking](#manual-peak-picking)
+
+### Phase Correction
+
+#### Prerequisites
+
+Raw NMR data must undergo Fourier transformation first. The NMR spectrum must be loaded into the main window of MestReNova.
+
+#### Steps
+
 
 ### Baseline Correction
 
+### Manual Peak Picking
+
+
+
 ## Reference: NMR Shifts of Commonly Used Solvents
+
+
+| Solvent | ¹H (ppm) | ¹³C (ppm) |
+--- | --- | ---
+| C₆D₆ (Benzene‑d₆) | 7.16 | 128.06 |
+| CDCl₃ (Chloroform‑d) | 7.26 | 77.16 |
+| CD₂Cl₂ (Dichloromethane‑d₂) | 5.32 | 53.84 |
+| THF‑d₈ (Tetrahydrofuran‑d₈) | 1.72, 3.58 | 25.31, 67.21 |
+| Toluene‑d₈ | 2.09 (CH₃), 7.00 (Ar-H) | 20.43 (CH₃), 125.75, 128.83, 137.46 (Ar) |
+
+

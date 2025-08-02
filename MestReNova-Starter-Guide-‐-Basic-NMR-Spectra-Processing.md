@@ -31,7 +31,7 @@ A full-length chemistry research paper may contain over a hundred plotted NMR sp
 An NMR spectrum pre-processed in MestReNova after performing phase correction, baseline correction, and peak picking.
 
 ![Illustration1.](https://github.com/elapsheva/tech_writing/blob/main/Illustration1.jpg)
-
+Figure 1. Raw NMR spectrum after performing phase correction, baseline correction, and manual peak picking.
 
 ## How to Use MestReNova for Routine NMR Analysis
 

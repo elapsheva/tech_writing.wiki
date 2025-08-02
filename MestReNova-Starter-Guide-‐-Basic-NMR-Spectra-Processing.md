@@ -28,6 +28,10 @@ A full-length chemistry research paper may contain over a hundred plotted NMR sp
 
 ### Example
 
+An NMR spectrum pre-processed in MestReNova after performing phase correction, baseline correction, and peak picking.
+
+
+
 
 ## How to Use MestreNova for Routine NMR Analysis
 

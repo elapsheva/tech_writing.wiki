@@ -33,6 +33,7 @@ An NMR spectrum pre-processed in MestReNova after performing phase correction, b
 ![Illustration1.](https://github.com/elapsheva/tech_writing/blob/main/Illustration1.jpg)
 **Figure 1.** Raw NMR spectrum after performing phase correction, baseline correction, and manual peak picking.
 
+
 ## How to Use MestReNova for Routine NMR Analysis
 
 ### Table of Contents
@@ -56,8 +57,10 @@ Raw NMR data must undergo Fourier transformation first. The NMR spectrum must be
 3. Left click inside the phase correction window and drag the cursor until the peaks on the NMR screen look symmetrical for zero-phase correction.
 Right click inside the phase correction window and drag the cursor until the peaks on the NMR screen look symmetrical for first order phase correction.
 
+
 ![Illustration2.](https://github.com/elapsheva/tech_writing/blob/main/Illustration%202.jpg)
 **Figure 2.** Phase Correction window.
+
 
 4. Close the **Phase Correction** window.
 
@@ -78,8 +81,10 @@ It is generally recommended to perform phase correction before baseline correcti
 3. Select **Baseline Correction** from the drop-down menu.
 4. Select the desired Method in the **Method** tab. Polynomial fit is the most frequently used one.
 
+
 ![Illustration3.](https://github.com/elapsheva/tech_writing/blob/main/Illustration3.jpg)
 **Figure 3.** Baseline Correction window.
+
 
 5. Click **OK** to apply changes.
 6. Close the **Baseline Correction** window.
@@ -94,8 +99,10 @@ Helps you manually assign a chemical shift to each peak of interest and display 
 2. From the drop-down menu, select **Peak Picking**.
 3. Select **Peak by Peak**.
 
+
 ![Illustration4.](https://github.com/elapsheva/tech_writing/blob/main/Illustration%204.jpg)
 **Figure 4.** Manual peak picking menu.
+
 
 4. Move the crosshair over the top of the peak of interest and left click. The chemical shift value in ppm will appear over the peak.
 5. Repeat the procedure for all the peaks on the spectrum.

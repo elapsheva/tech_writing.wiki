@@ -49,6 +49,15 @@ Raw NMR data must undergo Fourier transformation first. The NMR spectrum must be
 
 #### Steps
 
+1. Go to **Processing** and select **Phase Correction**.
+2. Left click inside the phase correction window and drag the cursor until the peaks on the NMR screen look symmetrical for zero-phase correction.
+Right click inside the phase correction window and drag the cursor until the peaks on the NMR screen look symmetrical for first order phase correction.
+
+![Illustration2.](https://github.com/elapsheva/tech_writing/blob/main/Illustration%202.jpg)
+
+
+
+
 
 ### Baseline Correction
 

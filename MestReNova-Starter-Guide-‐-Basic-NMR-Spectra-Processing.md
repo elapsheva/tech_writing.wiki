@@ -49,21 +49,49 @@ Raw NMR data must undergo Fourier transformation first. The NMR spectrum must be
 
 #### Steps
 
-1. Go to **Processing** and select **Phase Correction**.
-2. Left click inside the phase correction window and drag the cursor until the peaks on the NMR screen look symmetrical for zero-phase correction.
+1. Go to **Processing** in the **General Toolbar**.
+2. Select **Phase Correction**.
+3. Left click inside the phase correction window and drag the cursor until the peaks on the NMR screen look symmetrical for zero-phase correction.
 Right click inside the phase correction window and drag the cursor until the peaks on the NMR screen look symmetrical for first order phase correction.
 
 ![Illustration2.](https://github.com/elapsheva/tech_writing/blob/main/Illustration%202.jpg)
 
+4. Close the **Phase Correction** window.
 
-
-
+The resulting NMR spectrum will have the phase corrected and peak lines not reaching below the baseline.
 
 ### Baseline Correction
 
+#### Prerequisites
+
+It is generally recommended to perform phase correction before baseline correction.
+
+#### Steps
+
+1. Go to **Processing** in the **General Toolbar**.
+2. Select **Baseline**.
+3. Select **Baseline Correction** from the drop-down menu.
+4. Select the desired Method in the **Method** tab. Polynomial fit is the most frequently used one.
+
+![Illustration3.](https://github.com/elapsheva/tech_writing/blob/main/Illustration3.jpg)
+
+5. Click **OK** to apply changes.
+6. Close the **Baseline Correction** window.
+
+The resulting NMR spectrum will have a smooth baseline.
+
 ### Manual Peak Picking
 
+1. Go to the **Analysis** menu in the **General Toolbar**.
+2. From the drop-down menu, select **Peak Picking**.
+3. Select **Peak by Peak**.
 
+![Illustration4.](https://github.com/elapsheva/tech_writing/blob/main/Illustration%204.jpg)
+
+4. Move the crosshair over the top of the peak of interest and left click. The chemical shift value in ppm will appear over the peak.
+5. Repeat the procedure for all the peaks on the spectrum.
+
+The resulting NMR spectrum will have all the peaks assigned with chemical shifts.
 
 ## Reference: NMR Shifts of Commonly Used Solvents
 

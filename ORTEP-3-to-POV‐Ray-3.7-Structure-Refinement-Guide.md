@@ -4,7 +4,16 @@ ORTEP 3 is a chemistry software package used to process crystallographic informa
 
 ## What is POV-Ray 3.7
 
-POV-Ray 3.7 is a graphic platform to create high-quality graphics based on 
+POV-Ray 3.7 is a graphic platform to create high-quality graphics based on the ray-tracing technique, allowing to create illustrations for a wide range of documents, including scientific manuscripts.
+
+In this guide, you will find the information on how to:
+
+- Upload a crystal structure into ORTEP;
+- Create a preliminary template of the desired illustration; 
+- Export the illustration template into POV-Ray 3.7;
+- Plot the high-quality graphics based on the illustration template. 
+
+## Why present X-ray crystallographic information in the graphic format?
 
 
 

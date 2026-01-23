@@ -26,7 +26,7 @@ Chemistry-related scientific publications frequently use depictions of crystal s
 
 ### Example
 
-![Illustration5.](https://github.com/elapsheva/tech_writing/blob/main/Illustration4.png)
+![Illustration6.](https://github.com/elapsheva/tech_writing/blob/main/Illustration6.png)
 
 
 **Figure 1.** The crystal structure of 9,10-diiodo-1-carba-7-phosphadodecaborane rendered using POV-Ray 3.7

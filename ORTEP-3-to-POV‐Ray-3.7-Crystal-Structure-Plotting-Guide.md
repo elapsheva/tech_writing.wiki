@@ -36,9 +36,10 @@ Chemistry-related scientific publications frequently use depictions of the cryst
 
 ### Table of Contents
 
-1. Uploading and editing crystal structure into ORTEP 3
+1. [Uploading and editing crystal structure into ORTEP 3](#uploading-and-editing-crystal-structure-into-ortep-3)
 2. Writing the POV-Ray file
 3. Plotting the crystal structure with POV-Ray 3.7
 
+### Uploading and editing crystal structure into ORTEP 3
 
 

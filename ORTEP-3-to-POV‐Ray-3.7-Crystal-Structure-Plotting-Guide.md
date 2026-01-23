@@ -26,7 +26,7 @@ Chemistry-related scientific publications frequently use depictions of the cryst
 
 ### Example
 
-![Illustration.](https://github.com/elapsheva/tech_writing/blob/main/Illustration4.png)
+![Illustration5.](https://github.com/elapsheva/tech_writing/blob/main/Illustration4.png)
 
 
 **Figure 1.** The crystal structure of 9,10-Diiodo-1-carba-7-phosphadodecaborane rendered using POV-Ray 3.7
@@ -42,4 +42,24 @@ Chemistry-related scientific publications frequently use depictions of the cryst
 
 ### Uploading a crystal structure into ORTEP 3 and editing it
 
+In this section, we will upload a crystal structure into ORTEP 3 and do the preliminary editing.
+
+#### Prerequisites
+
+ORTEP 3 must be installed on your PC, and you should have a .cif file of the target crystal structure available.
+
+#### Steps
+
+1. Open the ORTEP 3 window.
+2. Click **Files** on top ribbon and select **Open File**.
+3. Navigate to the .cif file location and click **Save**.
+
+![Illustration5.](https://github.com/elapsheva/tech_writing/blob/main/Illustration5.png)
+
+
+**Figure 2.** The crystal structure of Chlorophyllonic acid A methyl ester rendered by ORTEP 3
+
+4. Left-click and drag the mouse to position the structure at the desired angle.
+5. If there are any atoms you do not want on the final picture, go to **Contents** on the top ribbon and click **Exclude Options...** to delete the atoms.
+6. 
 

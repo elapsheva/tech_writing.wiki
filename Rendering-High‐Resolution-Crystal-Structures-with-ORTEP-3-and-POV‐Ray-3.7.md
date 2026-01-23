@@ -42,7 +42,7 @@ Chemistry-related scientific publications frequently use depictions of the cryst
 
 ### Uploading a crystal structure into ORTEP 3 and editing it
 
-In this section, we will upload a crystal structure into ORTEP 3 and do the preliminary editing.
+In this section, we will upload a crystal structure into ORTEP 3 and perform the preliminary editing.
 
 #### Prerequisites
 

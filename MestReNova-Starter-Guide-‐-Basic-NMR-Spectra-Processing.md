@@ -9,7 +9,7 @@ In this guide, you will information on performing preliminary steps of 1D NMR sp
 - Manual peak picking.
 
 
-## Why visualize, "clean up" and plot NMR spectral data? 
+## Why Visualize, "Clean Up" and Plot NMR Spectral Data? 
 
 ### Summary
 

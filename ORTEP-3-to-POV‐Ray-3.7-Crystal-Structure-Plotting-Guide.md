@@ -57,7 +57,7 @@ ORTEP 3 must be installed on your PC, and you should have a .cif file of the tar
 ![Illustration5.](https://github.com/elapsheva/tech_writing/blob/main/Illustration5.png)
 
 
-**Figure 2.** The crystal structure of Chlorophyllonic acid A methyl ester rendered by ORTEP 3
+**Figure 2.** The crystal structure of Chlorophyllonic acid A methyl ester rendered in ORTEP 3
 
 4. Left-click and drag the mouse to position the structure at the desired angle.
 5. If there are any atoms you do not want on the final picture, go to **Contents** on the top ribbon and click **Exclude Options...** to delete the atoms.

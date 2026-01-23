@@ -46,7 +46,7 @@ In this section, we will upload a crystal structure into ORTEP 3 and perform the
 
 #### Prerequisites
 
-ORTEP 3 must be installed on your PC and you should have a .cif file of the target crystal structure available.
+ORTEP 3 must be installed on your PC, and you must have a .cif file of the target crystal structure available.
 
 #### Steps
 

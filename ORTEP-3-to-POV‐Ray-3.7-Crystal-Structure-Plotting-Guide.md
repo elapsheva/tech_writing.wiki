@@ -24,12 +24,19 @@ POV-Ray 3.7 allows to manipulate imported graphic information, creating high-qua
 
 Chemistry-related scientific publications frequently use depictions of the crystal structures, along with reaction schemes. This is particularly relevant to inorganic, organometallic and biological chemistry, where the crystal structure is usually necessary to understand the study's findings. 
 
+### Example
+
+![Illustration.](https://github.com/elapsheva/tech_writing/blob/main/Illustration4.png)
+**Figure 1.** The crystal structure of 9,10-Diiodo-1-carba-7-phosphadodecaborane rendered using POV-Ray 3.7
+
 
 ## How to use Povray to plot publication-quality structures imported from ORTEP
 
 ### Table of Contents
 
-1.
-2.
-3.
+1. Uploading and editing crystal structure into ORTEP 3
+2. Writing the POV-Ray file
+3. Plotting the crystal structure with POV-Ray 3.7
+
+
 

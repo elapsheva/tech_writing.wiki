@@ -16,7 +16,7 @@ In this guide, you will find the information on how to:
 ## Why present X-ray crystallographic information in the graphic format?
 
 ### Summary
-X-ray crystallography provides the information about the atom types and atom arrangements, allowing to determine interplanar distances and unit cell types, as well as unit cell weights and compound densities. 
+X-ray crystallography provides information about the atom types and atom arrangements, allowing to determine interplanar distances and unit cell types, as well as unit cell weights and compound densities. 
 ORTEP 3 software allows to import and analyze crystallographic information used to illustrate or corroborate scientific findings.
 POV-Ray 3.7 allows to manipulate imported graphic information, creating high-quality illustrations. In this guide, you will find information pertaining to rendering crystal structures.
 

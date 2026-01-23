@@ -13,7 +13,7 @@ In this guide, you will find the information on how to:
 - Export the illustration template into POV-Ray 3.7;
 - Plot the high-quality graphics based on the illustration template. 
 
-## Why present X-ray crystallographic information in the graphic format?
+## Why Present X-ray Crystallographic Information in the Graphic Format?
 
 ### Summary
 X-ray crystallography provides information about the atom types and atom arrangements, allowing to determine interplanar distances and unit cell types, as well as unit cell weights and compound densities. 
@@ -29,10 +29,10 @@ Chemistry-related scientific publications frequently use depictions of crystal s
 ![Illustration5.](https://github.com/elapsheva/tech_writing/blob/main/Illustration4.png)
 
 
-**Figure 1.** The crystal structure of 9,10-Diiodo-1-carba-7-phosphadodecaborane rendered using POV-Ray 3.7
+**Figure 1.** The crystal structure of 9,10-diiodo-1-carba-7-phosphadodecaborane rendered using POV-Ray 3.7
 
 
-## How to use Povray to plot publication-quality structures imported from ORTEP
+## How to Use Povray to Plot Publication-Quality Structures Imported From ORTEP
 
 ### Table of Contents
 
@@ -40,7 +40,7 @@ Chemistry-related scientific publications frequently use depictions of crystal s
 2. [Writing the POV-Ray file](#writing-the-pov-ray-file)
 3. [Plotting the crystal structure with POV-Ray 3.7](#plotting-the-crystal-structure-with-pov-ray-3-7)
 
-### Uploading a crystal structure into ORTEP 3 and editing it
+### Uploading a Crystal Structure into ORTEP 3 and Editing it
 
 In this section, we will upload a crystal structure into ORTEP 3 and perform the preliminary editing.
 
@@ -57,7 +57,7 @@ ORTEP 3 must be installed on your PC, and you must have a .cif file of the targe
 ![Illustration5.](https://github.com/elapsheva/tech_writing/blob/main/Illustration5.png)
 
 
-**Figure 2.** The crystal structure of Chlorophyllonic acid A methyl ester rendered in ORTEP 3
+**Figure 2.** The crystal structure of chlorophyllonic acid A methyl ester rendered in ORTEP 3
 
 4. Left-click and drag the mouse to position the structure at the desired angle.
 5. If there are any atoms you do not want on the final picture, go to **Contents** on the top ribbon and click **Exclude Options...** to delete the atoms.

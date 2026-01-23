@@ -51,7 +51,7 @@ ORTEP 3 must be installed on your PC, and you must have a .cif file of the targe
 #### Steps
 
 1. Open the ORTEP 3 window.
-2. Click **Files** on top ribbon and select **Open File**.
+2. Click **Files** on the top ribbon and select **Open File**.
 3. Navigate to the .cif file location and click **Save**.
 
 ![Illustration5.](https://github.com/elapsheva/tech_writing/blob/main/Illustration5.png)

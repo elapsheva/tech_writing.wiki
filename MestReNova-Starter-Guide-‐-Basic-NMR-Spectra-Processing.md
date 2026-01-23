@@ -1,4 +1,4 @@
-## What is MestreNova?
+## What is MestReNova?
 
 MestReNova, also abbreviated as MNova, is a comprehensive NMR spectra processing tool. 
 It allows its users to view, process, analyze, and compare NMR spectroscopy data, including 2D NMR spectra.

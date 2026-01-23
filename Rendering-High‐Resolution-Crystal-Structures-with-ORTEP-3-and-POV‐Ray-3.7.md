@@ -8,7 +8,7 @@ POV-Ray 3.7 is a graphic platform to create high-quality graphics based on the r
 
 In this guide, you will find the information on how to:
 
-- Upload a crystal structure into ORTEP;
+- Upload a crystal structure into ORTEP 3;
 - Create a preliminary template of the desired illustration; 
 - Export the illustration template into POV-Ray 3.7;
 - Plot the high-quality graphics based on the illustration template. 

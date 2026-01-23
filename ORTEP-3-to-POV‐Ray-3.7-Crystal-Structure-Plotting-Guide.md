@@ -27,6 +27,8 @@ Chemistry-related scientific publications frequently use depictions of the cryst
 ### Example
 
 ![Illustration.](https://github.com/elapsheva/tech_writing/blob/main/Illustration4.png)
+
+
 **Figure 1.** The crystal structure of 9,10-Diiodo-1-carba-7-phosphadodecaborane rendered using POV-Ray 3.7
 
 

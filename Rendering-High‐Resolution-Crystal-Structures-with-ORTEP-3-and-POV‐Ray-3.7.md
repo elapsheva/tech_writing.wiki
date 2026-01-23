@@ -22,7 +22,7 @@ POV-Ray 3.7 allows to manipulate imported graphic information, creating high-qua
 
 ### Detailed Overview
 
-Chemistry-related scientific publications frequently use depictions of the crystal structures, along with reaction schemes. This is particularly relevant to inorganic, organometallic and biological chemistry, where the crystal structure is usually necessary to understand the study's findings. 
+Chemistry-related scientific publications frequently use depictions of crystal structures along with reaction schemes. This is particularly relevant to inorganic, organometallic and biological chemistry, where the crystal structure is usually necessary to understand the study's findings. 
 
 ### Example
 

@@ -37,8 +37,8 @@ Chemistry-related scientific publications frequently use depictions of the cryst
 ### Table of Contents
 
 1. [Uploading a crystal structure into ORTEP 3 and editing it](#uploading-a-crystal-structure-into-ortep-3-and-editing-it)
-2. Writing the POV-Ray file
-3. Plotting the crystal structure with POV-Ray 3.7
+2. [Writing the POV-Ray file](#writing-the-pov-ray-file)
+3. [Plotting the crystal structure with POV-Ray 3.7](#plotting-the-crystal-with-pov-ray-3.7]
 
 ### Uploading a crystal structure into ORTEP 3 and editing it
 
@@ -61,5 +61,6 @@ ORTEP 3 must be installed on your PC, and you should have a .cif file of the tar
 
 4. Left-click and drag the mouse to position the structure at the desired angle.
 5. If there are any atoms you do not want on the final picture, go to **Contents** on the top ribbon and click **Exclude Options...** to delete the atoms.
-6. 
+
+
 

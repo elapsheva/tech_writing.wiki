@@ -96,6 +96,12 @@ Steps 1-3 of the previous section must be complete, and the crystal structure sh
 7. Repeat steps 1-5 for Hydrogen, but select **Sphere** under **Ellipsoid Type** on step 4.
 8. Click **File**, then select **Write POV-Ray file** from the drop-down menu.
 9. Select **ORTEP ellipsoids** in the pop-up window.
+
+
+![Illustration9.](https://github.com/elapsheva/tech_writing/blob/main/Illustration9.png)
+
+**Figure 5**. Selecting the crystal structure style for POV-Ray 3.7 interface 
+
 10. Click **OK**.
  
 ### Plotting the crystal structure with POV-Ray 3.7
@@ -104,12 +110,21 @@ In this section, you will find instructions for plotting and modifying the cryst
 
 #### Prerequisites
 
-The steps for exporting a POV-Ray file from the previous section should be complete.
+The steps for exporting a POV-Ray file from the previous section should be complete. POV-Ray 3.7 must be installed on your computer.
 
 #### Steps
 
 1. Open the POV-Ray 3.7 window.
-2.  
+2. Click **File**, then select **Open File..." from the drop-down menu.
+3. The file of interest has a name "ortep.pov" by default. Navigate to the file and click **Open**.
+
+![Illustration10.](https://github.com/elapsheva/tech_writing/blob/main/Illustration10.png)
+
+
+**Figure 6**. Opening the exported file in POV-Ray 3.7.
+
+4. 
+
 
 
 

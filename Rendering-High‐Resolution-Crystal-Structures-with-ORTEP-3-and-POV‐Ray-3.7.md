@@ -98,4 +98,18 @@ Steps 1-3 of the previous section must be complete, and the crystal structure sh
 9. Select **ORTEP ellipsoids** in the pop-up window.
 10. Click **OK**.
  
+### Plotting the crystal structure with POV-Ray 3.7
+
+In this section, you will find instructions for plotting and modifying the crystal structure. For the purposes of this guide, the new .ini file will be created to improve graphics quality.
+
+#### Prerequisites
+
+The steps for exporting a POV-Ray file from the previous section should be complete.
+
+#### Steps
+
+1. Open the POV-Ray 3.7 window.
+2.  
+
+
 

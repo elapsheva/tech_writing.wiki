@@ -59,8 +59,43 @@ ORTEP 3 must be installed on your PC, and you must have a .cif file of the targe
 
 **Figure 2.** The crystal structure of chlorophyllonic acid A methyl ester rendered in ORTEP 3
 
-4. Left-click and drag the mouse to position the structure at the desired angle.
+4. Drag the cursor with the left mouse button to position the structure at the desired angle.
 5. If there are any atoms you do not want on the final picture, go to **Contents** on the top ribbon and click **Exclude Options...** to delete the atoms.
 
+### Writing the POV-Ray file
 
+In this section, you will find instructions for exporting the crystallographic data as a .povray file. You will also find instructions for modifying atom types.
+
+#### Prerequisites
+
+Steps 1-3 of the previous section must be complete, and the crystal structure should be positioned at the desired angle in ORTEP 3 window.
+
+#### Steps
+
+1. Click **Style**, then choose **Set Element Style** from the drop-down menu.
+2. In the following menu, select any element type except Hydrogen (Figure 3).
+
+
+![Illustration7.](https://github.com/elapsheva/tech_writing/blob/main/Illustration7.png)
+
+
+**Figure 3.** The element type selection window in ORTEP 3
+
+
+3. Click **Modify** to open the **Ellipsoid Properties** window. 
+4. Under **Ellipsoid Type**, select **Principal+Boundary** (Figure 4).
+
+
+
+![Illustration8.](https://github.com/elapsheva/tech_writing/blob/main/Illustration8.png)
+
+**Figure 4**. Setting ellipsoid types in ORTEP 3 
+
+5. Click **OK**.
+6. Repeat steps 1-5 for every element type except Hydrogen.
+7. Repeat steps 1-5 for Hydrogen, but select **Sphere** under **Ellipsoid Type** on step 4.
+8. Click **File**, then select **Write POV-Ray file** from the drop-down menu.
+9. Select **ORTEP ellipsoids** in the pop-up window.
+10. Click **OK**.
+ 
 

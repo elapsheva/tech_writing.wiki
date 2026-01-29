@@ -125,10 +125,14 @@ The steps for exporting a POV-Ray file from the previous section should be compl
 
 4. In the main window of POV-Ray 3.7, change background color under **background** from **Black** to **White** (Figure 7).
 
+
+
 ![Illustration11.](https://github.com/elapsheva/tech_writing/blob/main/Illustration11.png)
 
 
-5. 
+
+
+5. Next, change bond texture (under **Bond_Texture**), hydrogen bond texture (under HBond_Texture), equator texture (under Equator_Texture), and hydrogen atom texture (under Texture_H) from **White** to **Black** (Figure 8). Any atom and bond colors can be changed in the main window. To select custom colors, visit the POV-Ray color chart (https://www.buckosoft.com/~dick/pov/colors.php), click on the color of choice to view its encoding, and replace the color in the corresponding line. For example, if you wish to change the color of nitrogen atoms on the final illustration, change the color under **Texture_N**.
 
 
 

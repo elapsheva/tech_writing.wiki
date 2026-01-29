@@ -118,12 +118,17 @@ The steps for exporting a POV-Ray file from the previous section should be compl
 2. Click **File**, then select **Open File..." from the drop-down menu.
 3. The file of interest has a name "ortep.pov" by default. Navigate to the file and click **Open**.
 
+
+
+
 ![Illustration10.](https://github.com/elapsheva/tech_writing/blob/main/Illustration10.png)
 
 
 **Figure 6**. Opening the exported file in POV-Ray 3.7
 
 4. In the main window of POV-Ray 3.7, change background color under **background** from **Black** to **White** (Figure 7).
+
+
 
 
 
@@ -140,12 +145,19 @@ The steps for exporting a POV-Ray file from the previous section should be compl
 
 
 
+
+
 ![Illustration12.](https://github.com/elapsheva/tech_writing/blob/main/Illustration12.png)
 
 
 
-**Figure 7**. Replacing the bond texture, equator texture and hydrogen atom texture in POV-Ray 3.7
+**Figure 8**. Replacing the bond texture, equator texture and hydrogen atom texture in POV-Ray 3.7
 
 
+6. To improve the picture quality, we will write a custom .ini file in this guide. POV-Ray .ini files are typically located in C:\Users\...\Documents\POV-ray\3.7.  Find the folder containing .ini files by clicking the **Ini** button on the top ribbon.
+
+7. Using **Notepad**, write the custom text file file (see **Figure 9**). Save it as res1600.ini file in the folder with other .ini files. 
+
+![Illustration13.](https://github.com/elapsheva/tech_writing/blob/main/Illustration13.png)
 
 

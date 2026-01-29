@@ -1,35 +1,35 @@
 ## What is ORTEP 3
 
-ORTEP 3 is a chemistry software package used to process crystallographic information, refine crystal structures, and create publication-quality graphics to illustrate scientific manuscripts. Its functionality allows for exporting graphic information in multiple file formats.
+ORTEP 3 is a chemistry software package used to process crystallographic information, refine crystal structures, and create publication-quality graphics to illustrate scientific manuscripts. Its functionality allows exporting graphic information in multiple file formats.
 
 ## What is POV-Ray 3.7
 
-POV-Ray 3.7 is a graphics platform for creating high-quality graphics based on the ray-tracing technique, which allows users to create illustrations for a wide range of documents, including scientific manuscripts.
+POV-Ray 3.7 is an application for creating high-quality graphics based on the ray-tracing technique. It is used for a wide range of documents, including scientific manuscripts.
 
 In this guide, you will find the information on how to:
 
-- Upload a crystal structure into ORTEP 3;
-- Create a preliminary template of the desired illustration; 
-- Export the illustration template into POV-Ray 3.7;
-- Plot the high-quality graphics based on the illustration template. 
+- upload a crystal structure into ORTEP 3
+- create a preliminary template of the illustration 
+- export the illustration template into POV-Ray 3.7
+- plot the high-quality graphics based on the template 
 
 ## Why Present X-ray Crystallographic Information in the Graphic Format?
 
 ### Summary
-X-ray crystallography provides information about the atom types and atom arrangements, allowing to determine interplanar distances and unit cell types, as well as unit cell weights and compound densities. 
-ORTEP 3 software allows to import and analyze crystallographic information used to illustrate or corroborate scientific findings.
-POV-Ray 3.7 allows to manipulate imported graphic information, creating high-quality illustrations. In this guide, you will find information pertaining to rendering crystal structures.
+
+X-ray crystallography provides information about the atom types and crystal structures, allowing to determine interplanar distances and unit cell types, as well as unit cell weights and compound densities. There is a wide range of applications available to view and draw crystal structures.
 
 ### Detailed Overview
 
-Chemistry-related scientific publications frequently use depictions of crystal structures along with reaction schemes. This is particularly relevant to inorganic, organometallic and biological chemistry, where the crystal structure is usually necessary to understand the study's findings. 
+The crystal structure is usually necessary to understand the study's findings in inorganic, organometallic and protein-related biological chemistry. ORTEP 3 software allows to import and analyze crystallographic information used to corroborate scientific findings, such as reaction pathways.
+POV-Ray 3.7 can manipulate imported graphic information, creating high-quality illustrations. In this guide, you will find information pertaining to rendering crystal structures with POV-Ray 3.7. 
 
 ### Example
 
 ![Illustration6.](https://github.com/elapsheva/tech_writing/blob/main/Illustration6.png)
 
 
-**Figure 1.** The crystal structure of 9,10-diiodo-1-carba-7-phosphadodecaborane rendered using POV-Ray 3.7
+**Figure 1.** The crystal structure of 9,10-diiodo-1-carba-7-phosphadodecaborane rendered using POV-Ray 3.7 (Zakharin et al. 2001)
 
 
 ## How to Use Povray to Plot Publication-Quality Structures Imported From ORTEP
@@ -52,23 +52,23 @@ ORTEP 3 must be installed on your PC, and you must have a .cif file of the targe
 
 1. Open the ORTEP 3 window.
 2. Click **Files** on the top ribbon and select **Open File**.
-3. Navigate to the .cif file location and click **Save**.
+3. Navigate to the .cif file location and click **Save** (**Figure 2**).
 
 ![Illustration5.](https://github.com/elapsheva/tech_writing/blob/main/Illustration5.png)
 
 
-**Figure 2.** The crystal structure of chlorophyllonic acid A methyl ester rendered in ORTEP 3
+**Figure 2.** The crystal structure of chlorophyllonic acid A methyl ester rendered in ORTEP 3 (Yamamoto et al. 1992)
 
 4. Drag the cursor with the left mouse button to position the structure at the desired angle.
-5. If there are any atoms you do not want on the final picture, go to **Contents** on the top ribbon and click **Exclude Options...** to delete the atoms.
+5. If there are any atoms you wish to remove final, go to **Contents** on the top ribbon and click **Exclude Options...** to delete the atoms.
 
 ### Writing the POV-Ray file
 
-In this section, you will find instructions for exporting the crystallographic data as a .povray file. You will also find instructions for modifying atom types.
+In this section, you will find instructions for exporting the crystallographic data as a POV-Ray file. You will also find instructions for modifying appearances of atom types.
 
 #### Prerequisites
 
-Steps 1-3 of the previous section must be complete, and the crystal structure should be positioned at the desired angle in ORTEP 3 window.
+Steps 1-3 of the previous section must be completed, and the crystal structure should be positioned at the desired angle in ORTEP 3 window.
 
 #### Steps
 
@@ -121,9 +121,17 @@ The steps for exporting a POV-Ray file from the previous section should be compl
 ![Illustration10.](https://github.com/elapsheva/tech_writing/blob/main/Illustration10.png)
 
 
-**Figure 6**. Opening the exported file in POV-Ray 3.7.
+**Figure 6**. Opening the exported file in POV-Ray 3.7
 
-4. 
+4. In the main window of POV-Ray 3.7, change background color under **background** from **Black** to **White** (Figure 7).
+
+![Illustration11.](https://github.com/elapsheva/tech_writing/blob/main/Illustration11.png)
+
+
+5. 
+
+
+
 
 
 

@@ -38,7 +38,7 @@ POV-Ray 3.7 can manipulate imported graphic information, creating high-quality i
 
 1. [Uploading a crystal structure into ORTEP 3 and editing it](#uploading-a-crystal-structure-into-ortep-3-and-editing-it)
 2. [Writing the POV-Ray file](#writing-the-pov-ray-file)
-3. [Plotting the crystal structure with POV-Ray 3.7](#plotting-the-crystal-structure-with-pov-ray-3-7)
+3. [Plotting the crystal structure with POV-Ray 3.7](#plotting-the-crystal-structure-with-pov-ray-3.7)
 
 ### Uploading a Crystal Structure into ORTEP 3 and Editing it
 

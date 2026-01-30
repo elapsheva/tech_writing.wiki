@@ -89,7 +89,7 @@ Steps 1-3 of the previous section must be completed, and the crystal structure s
 
 ![Illustration8.](https://github.com/elapsheva/tech_writing/blob/main/Illustration8.png)
 
-**Figure 4**. Setting ellipsoid types in ORTEP 3 
+**Figure 4.** Setting ellipsoid types in ORTEP 3 
 
 5. Click **OK**.
 6. Repeat steps 1-5 for every element type except Hydrogen.
@@ -100,7 +100,7 @@ Steps 1-3 of the previous section must be completed, and the crystal structure s
 
 ![Illustration9.](https://github.com/elapsheva/tech_writing/blob/main/Illustration9.png)
 
-**Figure 5**. Selecting the crystal structure style for POV-Ray 3.7 interface 
+**Figure 5.** Selecting the crystal structure style for POV-Ray 3.7 interface 
 
 10. Click **OK**.
  
@@ -124,7 +124,7 @@ The steps for exporting a POV-Ray file from the previous section should be compl
 ![Illustration10.](https://github.com/elapsheva/tech_writing/blob/main/Illustration10.png)
 
 
-**Figure 6**. Opening the exported file in POV-Ray 3.7
+**Figure 6.** Opening the exported file in POV-Ray 3.7
 
 4. In the main window of POV-Ray 3.7, change background color under **background** from **Black** to **White** (Figure 7).
 
@@ -136,12 +136,12 @@ The steps for exporting a POV-Ray file from the previous section should be compl
 
 
 
-**Figure 7**. Replacing the background color in POV-Ray 3.7
+**Figure 7.** Replacing the background color in POV-Ray 3.7
 
 
 
 
-5. Next, change bond texture (under **Bond_Texture**), hydrogen bond texture (under **HBond_Texture**), equator texture (under **Equator_Texture**), and hydrogen atom texture (under **Texture_H**) colors from **White** to **Black** (Figure 8). Any atom and bond colors can be changed in the main window. To select custom colors, visit the POV-Ray color chart (https://www.buckosoft.com/~dick/pov/colors.php), click on the color of choice to view its encoding, and replace the color in the corresponding line. For example, if you wish to change the color of nitrogen atoms on the final illustration, change the color under **Texture_N**. 
+5. Next, change bond texture (under **Bond_Texture**), hydrogen bond texture (under **HBond_Texture**), equator texture (under **Equator_Texture**), and hydrogen atom texture (under **Texture_H**) colors from **White** to **Black** (**Figure 8**). Any atom and bond colors can be changed in the main window. To select custom colors, visit the POV-Ray color chart (https://www.buckosoft.com/~dick/pov/colors.php), click on the color of choice to view its encoding, and replace the color in the corresponding line. For example, if you wish to change the color of nitrogen atoms on the final illustration, change the color under **Texture_N**. 
 
 
 
@@ -151,7 +151,7 @@ The steps for exporting a POV-Ray file from the previous section should be compl
 
 
 
-**Figure 8**. Replacing the bond texture, equator texture and hydrogen atom texture in POV-Ray 3.7
+**Figure 8.** Replacing the bond texture, equator texture and hydrogen atom texture in POV-Ray 3.7
 
 
 6. To improve the picture quality, we will write a custom .ini file in this guide. POV-Ray .ini files are typically located in C:\Users\...\Documents\POV-ray\3.7.  Find the folder containing .ini files by clicking the **Ini** button on the top ribbon.
@@ -159,5 +159,32 @@ The steps for exporting a POV-Ray file from the previous section should be compl
 7. Using **Notepad**, write the custom text file file (see **Figure 9**). Save it as res1600.ini file in the folder with other .ini files. 
 
 ![Illustration13.](https://github.com/elapsheva/tech_writing/blob/main/Illustration13.png)
+
+**Figure 9.** The text of the custom .ini file
+
+
+
+8. In the main window of POV-Ray 3.7, click **Ini** on the top ribbon. 
+
+9. Click **Browse** and select "RES1600.INI" under **Name** (**Figure 10**).
+
+
+![Illustration14.](https://github.com/elapsheva/tech_writing/blob/main/Illustration14.png)
+
+**Figure 10.** Selecting the .ini file 
+
+
+10. Click **Render**. A preview of the picture with file location will appear on the screen.
+
+
+#### Result
+
+The high-quality depiction of the crystal structure should now be available to use in presentations or publications. Consider labeling the atoms using **Microsoft Power Point** or other applications.  
+
+
+![Illustration15.](https://github.com/elapsheva/tech_writing/blob/main/Illustration15.png)
+
+
+**Figure 11.** The crystal structure of chlorophyllonic acid A methyl ester rendered in POV-Ray 3.7 (Yamamoto et al. 1992)
 
 

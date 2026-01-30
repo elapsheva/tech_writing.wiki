@@ -122,7 +122,7 @@ After following the steps of this guide, you will have your NMR spectrum ready f
 | Toluene‑d₈ | 2.09 (CH₃), 7.00 (Ar-H) | 20.43 (CH₃), 125.75, 128.83, 137.46 (Ar) |
 
 
-Gregory R. Fulmer, Alexander J. M. Miller, Nathaniel H. Sherden,Hugo E. Gottlieb, Abraham Nudelman, Brian M. Stoltz, John E. Bercaw, and
+Gregory R. Fulmer, Alexander J. M. Miller, Nathaniel H. Sherden, Hugo E. Gottlieb, Abraham Nudelman, Brian M. Stoltz, John E. Bercaw, and
 Karen I. Goldberg. 2010. "NMR Chemical Shifts of Trace Impurities: Common Laboratory Solvents, Organics, and Gases in Deuterated Solvents Relevant to the Organometallic Chemist." _Organometallics_ 29:2176–2179
 
 

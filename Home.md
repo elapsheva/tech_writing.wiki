@@ -10,7 +10,7 @@
 ### [Functional Document Sample](Functional-Document-Sample)
 
 
-### All the texts have been edited using the Chicago Manual of Style.
+### All texts have been edited using the Chicago Manual of Style.
 
 
 ### Please contact me via email:

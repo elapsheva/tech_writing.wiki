@@ -60,7 +60,7 @@ ORTEP 3 must be installed on your PC, and you must have a .cif file of the targe
 **Figure 2.** The crystal structure of chlorophyllonic acid A methyl ester rendered in ORTEP 3 (Yamamoto et al. 1992)
 
 4. Drag the cursor with the left mouse button to position the structure at the desired angle.
-5. If there are any atoms you wish to remove final, go to **Contents** on the top ribbon and click **Exclude Options...** to delete the atoms.
+5. If there are any atoms you wish to remove from the final image, go to **Contents** on the top ribbon and click **Exclude Options...** to delete the atoms.
 
 ### Writing the POV-Ray file
 

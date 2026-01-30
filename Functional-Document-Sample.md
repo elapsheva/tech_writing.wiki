@@ -1,2 +1,2 @@
-![FDS1.](https://github.com/elapsheva/tech_writing/blob/main/FDS1.png)
-![FDS2.](https://github.com/elapsheva/tech_writing/blob/main/FDS2.png)
+![FDS11.](https://github.com/elapsheva/tech_writing/blob/main/FDS11.png)
+![FDS22.](https://github.com/elapsheva/tech_writing/blob/main/FDS22.png)

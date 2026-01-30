@@ -73,7 +73,7 @@ Steps 1-3 of the previous section must be completed, and the crystal structure s
 #### Steps
 
 1. Click **Style**, then choose **Set Element Style** from the drop-down menu.
-2. In the following menu, select any element type except Hydrogen (Figure 3).
+2. In the following menu, select any element type except Hydrogen (**Figure 3**).
 
 
 ![Illustration7.](https://github.com/elapsheva/tech_writing/blob/main/Illustration7.png)
@@ -83,7 +83,7 @@ Steps 1-3 of the previous section must be completed, and the crystal structure s
 
 
 3. Click **Modify** to open the **Ellipsoid Properties** window. 
-4. Under **Ellipsoid Type**, select **Principal+Boundary** (Figure 4).
+4. Under **Ellipsoid Type**, select **Principal+Boundary** (**Figure 4**).
 
 
 
@@ -126,7 +126,7 @@ The steps for exporting a POV-Ray file from the previous section should be compl
 
 **Figure 6.** Opening the exported file in POV-Ray 3.7
 
-4. In the main window of POV-Ray 3.7, change background color under **background** from **Black** to **White** (Figure 7).
+4. In the main window of POV-Ray 3.7, change background color under **background** from **Black** to **White** (**Figure 7**).
 
 
 

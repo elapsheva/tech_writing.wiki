@@ -1,6 +1,6 @@
 ## What is ORTEP 3
 
-ORTEP 3 is a chemistry software package used to process crystallographic information, refine crystal structures, and create publication-quality graphics to illustrate scientific manuscripts. It allows exporting graphic information in multiple file formats.
+ORTEP 3 is a chemistry software package used to process crystallographic information, refine crystal structures, and create publication-quality graphics to illustrate scientific manuscripts. You can export graphical information in multiple file formats using ORTEP 3.
 
 ## What is POV-Ray 3.7
 

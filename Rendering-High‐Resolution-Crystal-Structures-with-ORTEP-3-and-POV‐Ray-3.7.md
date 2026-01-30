@@ -177,7 +177,7 @@ The steps for exporting a POV-Ray file from the previous section should be compl
 10. Click **Render**. A preview of the picture with file location will appear on the screen.
 
 
-#### Result
+## Result
 
 The high-quality depiction of the crystal structure should now be available to use in presentations or publications. Consider labeling the atoms using **Microsoft Power Point** or other applications.  
 
@@ -187,4 +187,11 @@ The high-quality depiction of the crystal structure should now be available to u
 
 **Figure 11.** The crystal structure of chlorophyllonic acid A methyl ester rendered in POV-Ray 3.7 (Yamamoto et al. 1992)
 
+
+## Reference list
+
+L. I. Zakharkin, G. G. Zhigareva, K. A. Lysenko, M. Yu. Antipin, and P. V. Petrovskii. 2001. "Electrophilic Iodination of 1-Carba-7-phosphadodecaborane. Molecular and Crystal Structure of 9,10-Diiodo-1-carba-7-phosphadodecaborane." _Russian Journal of General Chemistry_ 71:196–200
+
+Ken'ichi Yamamoto, Kanzo Sakata, Naoharu Watanabe, Akihito Yagi
+, Linda S. Brinen, Jon Clardy. 1992. "Chlorophyllonic acid and methyl ester, a new chlorophyll a related compound isolated as an antioxidant from short-necked clam, _ruditapes philippinarum_." _Tetrahedron Letters_ 33(18):2587–2588
 

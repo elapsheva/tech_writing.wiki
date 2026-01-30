@@ -11,7 +11,7 @@ In this guide, you will find the information on how to:
 - upload a crystal structure into ORTEP 3
 - create a preliminary template of the illustration 
 - export the illustration template into POV-Ray 3.7
-- plot the high-quality graphics based on the template 
+- plot the high-resolution image based on the template 
 
 ## Why Present X-ray Crystallographic Information in the Graphic Format?
 

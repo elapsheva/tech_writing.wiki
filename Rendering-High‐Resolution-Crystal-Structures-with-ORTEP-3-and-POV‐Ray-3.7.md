@@ -110,7 +110,7 @@ In this section, you will find instructions for plotting and modifying the cryst
 
 #### Prerequisites
 
-The steps for exporting a POV-Ray file from the previous section should be complete. POV-Ray 3.7 must be installed on your computer.
+The steps for exporting a POV-Ray file from the previous section should be completed. POV-Ray 3.7 must be installed on your computer.
 
 #### Steps
 

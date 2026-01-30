@@ -1,4 +1,4 @@
-### Welcome to my technical writing portfolio! Please look through the Wiki pages to find technical guides.
+### Welcome to my technical writing portfolio! Please browse the Wiki pages to find technical guides.
 
 #### User guides:
 

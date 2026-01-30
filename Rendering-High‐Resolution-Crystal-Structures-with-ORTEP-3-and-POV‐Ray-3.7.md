@@ -32,13 +32,13 @@ POV-Ray 3.7 can manipulate imported graphic information, creating high-quality i
 **Figure 1.** The crystal structure of 9,10-diiodo-1-carba-7-phosphadodecaborane rendered using POV-Ray 3.7 (Zakharin et al. 2001)
 
 
-## How to Use Povray to Plot Publication-Quality Structures Imported From ORTEP
+## How to Use POV-Ray to Plot Publication-Quality Structures Imported From ORTEP
 
 ### Table of Contents
 
 1. [Uploading a crystal structure into ORTEP 3 and editing it](#uploading-a-crystal-structure-into-ortep-3-and-editing-it)
 2. [Writing the POV-Ray file](#writing-the-pov-ray-file)
-3. [Plotting the crystal structure with POV-Ray 3.7](#plotting-the-crystal-structure-with-pov-ray-3.7)
+3. [Plotting the crystal structure with POV-Ray](#plotting-the-crystal-structure-with-pov-ray)
 
 ### Uploading a Crystal Structure into ORTEP 3 and Editing it
 
@@ -104,7 +104,7 @@ Steps 1-3 of the previous section must be completed, and the crystal structure s
 
 10. Click **OK**.
  
-### Plotting the crystal structure with POV-Ray 3.7
+### Plotting the crystal structure with POV-Ray
 
 In this section, you will find instructions for plotting and modifying the crystal structure. For the purposes of this guide, the new .ini file will be created to improve graphics quality.
 

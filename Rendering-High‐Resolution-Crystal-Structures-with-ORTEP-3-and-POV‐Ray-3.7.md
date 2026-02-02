@@ -68,7 +68,7 @@ In this section, you will find instructions for exporting the crystallographic d
 
 #### Prerequisites
 
-Steps 1-3 of the previous section must be completed, and the crystal structure should be positioned at the desired angle in ORTEP 3 window.
+Steps 1-3 of the previous section must be completed, and the crystal structure should be positioned at the desired angle in the ORTEP 3 window.
 
 #### Steps
 

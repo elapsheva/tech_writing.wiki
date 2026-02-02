@@ -36,17 +36,17 @@ POV-Ray 3.7 can manipulate imported graphic information, creating high-quality i
 
 ### Table of Contents
 
-1. [Uploading a crystal structure into ORTEP 3 and editing it](#uploading-a-crystal-structure-into-ortep-3-and-editing-it)
+1. [Uploading the crystal structure into ORTEP 3 and editing it](#uploading-the-crystal-structure-into-ortep-3-and-editing-it)
 2. [Writing the POV-Ray file](#writing-the-pov-ray-file)
 3. [Plotting the crystal structure with POV-Ray](#plotting-the-crystal-structure-with-pov-ray)
 
-### Uploading a Crystal Structure into ORTEP 3 and Editing it
+### Uploading the Crystal Structure into ORTEP 3 and Editing it
 
 In this section, we will upload a crystal structure into ORTEP 3 and perform the preliminary editing.
 
 #### Prerequisites
 
-ORTEP 3 must be installed on your PC, and you must have a .cif file of the target crystal structure available.
+ORTEP 3 must be installed on your PC, and you must have the .cif file of the target crystal structure available.
 
 #### Steps
 

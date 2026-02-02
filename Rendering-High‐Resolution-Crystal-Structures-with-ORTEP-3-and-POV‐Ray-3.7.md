@@ -68,7 +68,7 @@ In this section, you will find instructions for exporting the crystallographic d
 
 #### Prerequisites
 
-Steps 1-3 of the previous section must be completed, and the crystal structure should be positioned at the desired angle in the ORTEP 3 window.
+Steps 1-3 of the previous section must be completed, and the crystal structure must be positioned at the desired angle in the ORTEP 3 window.
 
 #### Steps
 
@@ -110,7 +110,7 @@ In this section, you will find instructions for plotting and modifying the cryst
 
 #### Prerequisites
 
-The steps for exporting a POV-Ray file from the previous section should be completed. POV-Ray 3.7 must be installed on your computer.
+The steps for exporting a POV-Ray file from the previous section must be completed. POV-Ray 3.7 must be installed on your computer.
 
 #### Steps
 
@@ -179,7 +179,7 @@ The steps for exporting a POV-Ray file from the previous section should be compl
 
 ## Result
 
-The high-quality depiction of the crystal structure should now be available to use in presentations or publications. Consider labeling the atoms using **Microsoft Power Point** or other applications.  
+The high-quality depiction of the crystal structure will now be available to use in presentations or publications. Consider labeling the atoms using **Microsoft Power Point** or another application.  
 
 
 ![Illustration15.](https://github.com/elapsheva/tech_writing/blob/main/Illustration15.png)

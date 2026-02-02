@@ -156,7 +156,7 @@ The steps for exporting a POV-Ray file from the previous section should be compl
 
 6. To improve the picture quality, we will write a custom .ini file in this guide. POV-Ray .ini files are typically located in C:\Users\...\Documents\POV-ray\3.7.  Find the folder containing .ini files by clicking the **Ini** button on the top ribbon.
 
-7. Using **Notepad**, write the custom text file file (see **Figure 9**). Save it as res1600.ini in the folder with other .ini files. 
+7. Using **Notepad**, write the custom text file (see **Figure 9**). Save it as res1600.ini in the folder with other .ini files. 
 
 ![Illustration13.](https://github.com/elapsheva/tech_writing/blob/main/Illustration13.png)
 
